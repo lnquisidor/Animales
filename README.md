@@ -6,7 +6,7 @@ Tienen cráneo.
 
 ### Mamíferos
 
-![alt text](image.png)
+![Mono](image.png)
 
 ### Reptiles
 
