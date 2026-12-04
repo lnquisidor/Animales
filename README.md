@@ -6,7 +6,7 @@ Tienen cráneo.
 
 ### Mamíferos
 
-![alt text](image.png)(https://es.wallpapers.com/imagenes-de-mono-bebe)
+![alt text](image.png)
 
 ### Reptiles
 
