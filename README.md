@@ -36,4 +36,4 @@ ___
 
 ## Invertebrados
 
-No tienen cráneo ${\color{green}\text{Texto green}}$.
+No tienen cráneo ${\color{green}\text{cráneo}}$.
