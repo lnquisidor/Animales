@@ -14,11 +14,11 @@ Tienen cráneo.
 
 ### Peces
 
-| Especie | Nombre científico | Tamaño |
-| :--- | :--- | :---: |
-| Lubina | Dicentrarchus labrax | 36 |
-| Rodaballo | Scophthalmus maximus | 20 |
-| Merluza | Merluccius merluccius | 27 |
+| Especie   |  Nombre científico     | Tamaño |
+| -------   |  -----------------     | :----: |
+| Lubina    |  Dicentrarchus labrax  | 36     |
+| Rodaballo | Scophthalmus maximus   | 20     |
+| Merluza   | Merluccius merluccius  | 27     |
 
 ### Aves
 
